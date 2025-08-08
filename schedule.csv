@@ -1,0 +1,64 @@
+emp_id,role,skills,Predicted_Availability_Hours,Assigned_Shift
+1796,manager,"leadership,financial acumen,pos knowledge,customer service,operations management,problem solving,communication,menu knowledge,product knowledge",4.9377975,6 PM to 15 AM
+1730,assistant_manager,"leadership,financial acumen,pos knowledge,customer service,operations management,problem solving,communication,menu knowledge,product knowledge",9.907711,1 PM to 10 AM
+1695,cook,"cooking skill,sop knowledge of products,knowledge of kitchen equipments,safety,hygiene,customer service,communication,product knowledge,efficiency",10.929837,2 PM to 11 AM
+1673,cook,"cooking skill,sop knowledge of products,knowledge of kitchen equipments,safety,hygiene,customer service,communication,order processing,product knowledge,menu knowledge,cash handling,up-selling,cross-selling",10.929837,6 PM to 15 AM
+1668,cook,"cooking skill,sop knowledge of products,knowledge of kitchen equipments,safety,hygiene,customer service,communication,product knowledge,efficiency",10.929837,3 PM to 12 AM
+1654,cook,"cooking skill,sop knowledge of products,knowledge of kitchen equipments,safety,hygiene,customer service,communication,order processing,product knowledge,menu knowledge,cash handling,up-selling,cross-selling,efficiency",10.929837,4 PM to 13 AM
+1632,cook,"cooking skill,sop knowledge of products,knowledge of kitchen equipments,safety,hygiene,customer service,communication,order processing,product knowledge,menu knowledge,cash handling,up-selling,cross-selling",10.929837,11 AM to 20 PM
+1647,cook,"cooking skill,sop knowledge of products,knowledge of kitchen equipments,safety,hygiene,customer service,communication,product knowledge,efficiency",10.929837,3 PM to 12 AM
+1587,cashier,"customer service,communication,order processing,product knowledge,menu knowledge,cash handling,up-selling,cross-selling,efficiency",9.652296,5 PM to 14 AM
+1555,cashier,"customer service,communication,order processing,product knowledge,menu knowledge,cash handling,up-selling,cross-selling,efficiency",9.652296,10 AM to 19 PM
+1487,server,"customer service,communication,product knowledge,menu knowledge,efficiency",9.845189,3 PM to 12 AM
+1465,server,"customer service,communication,product knowledge,menu knowledge,efficiency",9.845189,10 AM to 19 PM
+1440,server,"customer service,communication,product knowledge,menu knowledge,efficiency",9.845189,1 PM to 10 AM
+1800,manager,"pos_knowledge,financial_acumen,leadership",4.9377975,0 PM to 9 AM
+1801,assistant_manager,"leadership,problem_solving,inventory_management,scheduling",5.4446774,0 PM to 9 AM
+1802,cashier,"pos_system,customer_interaction,attention_to_detail,cash_handling",5.2213154,3 PM to 12 AM
+1803,cashier,"cash_handling,attention_to_detail,customer_interaction",5.2213154,6 PM to 15 AM
+1804,cashier,"pos_system,attention_to_detail,customer_interaction,cash_handling",5.2213154,1 PM to 10 AM
+1805,cook,"sop_knowledge,cooking_skill",6.5921097,11 AM to 20 PM
+1806,manager,"leadership,customer_service,pos_knowledge",4.9377975,2 PM to 11 AM
+1807,cashier,"attention_to_detail,cash_handling",5.2213154,3 PM to 12 AM
+1808,assistant_manager,"scheduling,leadership",5.4446774,6 PM to 15 AM
+1809,manager,"customer_service,pos_knowledge,leadership,financial_acumen",4.9377975,4 PM to 13 AM
+1810,cook,"sop_knowledge,food_safety,menu_planning",6.5921097,11 AM to 20 PM
+1811,manager,"leadership,financial_acumen",4.9377975,11 AM to 20 PM
+1812,manager,"financial_acumen,pos_knowledge,customer_service,leadership",4.9377975,3 PM to 12 AM
+1813,server,"communication,order_management",5.382156,0 PM to 9 AM
+1814,assistant_manager,"inventory_management,problem_solving,leadership",5.4446774,2 PM to 11 AM
+1815,cashier,"pos_system,attention_to_detail",5.2213154,5 PM to 14 AM
+1816,assistant_manager,"leadership,problem_solving,scheduling",5.4446774,0 PM to 9 AM
+1817,cashier,"attention_to_detail,cash_handling,pos_system,customer_interaction",5.2213154,10 AM to 19 PM
+1818,manager,"pos_knowledge,customer_service,financial_acumen",4.9377975,4 PM to 13 AM
+1819,manager,"leadership,pos_knowledge",4.9377975,3 PM to 12 AM
+1820,server,"customer_service,table_setting",5.382156,11 AM to 20 PM
+1821,server,"communication,order_management",5.382156,0 PM to 9 AM
+1822,manager,"pos_knowledge,financial_acumen",4.9377975,4 PM to 13 AM
+1823,assistant_manager,"problem_solving,leadership,scheduling,inventory_management",5.4446774,10 AM to 19 PM
+1824,cashier,"customer_interaction,cash_handling,pos_system",5.2213154,11 AM to 20 PM
+1825,server,"table_setting,order_management,communication",5.382156,3 PM to 12 AM
+1826,manager,"financial_acumen,customer_service",4.9377975,5 PM to 14 AM
+1827,manager,"financial_acumen,customer_service",4.9377975,1 PM to 10 AM
+1828,cashier,"pos_system,cash_handling",5.2213154,1 PM to 10 AM
+1829,cashier,"attention_to_detail,cash_handling",5.2213154,3 PM to 12 AM
+1830,assistant_manager,"problem_solving,inventory_management",5.4446774,4 PM to 13 AM
+1831,cook,"food_safety,sop_knowledge,cooking_skill",6.5921097,11 AM to 20 PM
+1832,assistant_manager,"scheduling,inventory_management",5.4446774,4 PM to 13 AM
+1833,server,"communication,order_management",5.382156,6 PM to 15 AM
+1834,server,"customer_service,communication,table_setting,order_management",5.382156,2 PM to 11 AM
+1835,server,"table_setting,order_management,customer_service",5.382156,11 AM to 20 PM
+1836,cook,"food_safety,cooking_skill,menu_planning,sop_knowledge",6.5921097,10 AM to 19 PM
+1837,cook,"cooking_skill,food_safety,menu_planning,sop_knowledge",6.5921097,2 PM to 11 AM
+1838,cashier,"attention_to_detail,customer_interaction,pos_system",5.2213154,0 PM to 9 AM
+1839,manager,"leadership,financial_acumen,pos_knowledge",4.9377975,2 PM to 11 AM
+1840,cashier,"attention_to_detail,cash_handling,pos_system",5.2213154,4 PM to 13 AM
+1841,server,"communication,table_setting",5.382156,1 PM to 10 AM
+1842,server,"order_management,customer_service,table_setting,communication",5.382156,6 PM to 15 AM
+1843,server,"table_setting,communication,customer_service",5.382156,2 PM to 11 AM
+1844,manager,"pos_knowledge,customer_service,leadership",4.9377975,11 AM to 20 PM
+1845,cashier,"customer_interaction,pos_system,cash_handling,attention_to_detail",5.2213154,0 PM to 9 AM
+1846,manager,"customer_service,financial_acumen,leadership,pos_knowledge",4.9377975,11 AM to 20 PM
+1847,manager,"customer_service,financial_acumen,leadership",4.9377975,0 PM to 9 AM
+1848,cook,"food_safety,cooking_skill,sop_knowledge",6.5921097,5 PM to 14 AM
+1849,manager,"pos_knowledge,customer_service,financial_acumen,leadership",4.9377975,5 PM to 14 AM

@@ -1,0 +1,8 @@
+role,skills
+manager,"leadership,financial acumen,pos knowledge,customer service,operations management,problem solving,communication,menu knowledge,product knowledge"
+assistant_manager,"leadership,financial acumen,pos knowledge,customer service,operations management,problem solving,communication,menu knowledge,product knowledge"
+cook,"cooking skill,sop knowledge of products,knowledge of kitchen equipments,safety,hygiene,customer service,communication,product knowledge,efficiency"
+cook,"cooking skill,sop knowledge of products,knowledge of kitchen equipments,safety,hygiene,customer service,communication,order processing,product knowledge,menu knowledge,cash handling,up-selling,cross-selling"
+cook,"cooking skill,sop knowledge of products,knowledge of kitchen equipments,safety,hygiene,customer service,communication,order processing,product knowledge,menu knowledge,cash handling,up-selling,cross-selling,efficiency"
+cashier,"customer service,communication,order processing,product knowledge,menu knowledge,cash handling,up-selling,cross-selling,efficiency"
+server,"customer service,communication,product knowledge,menu knowledge,efficiency"
